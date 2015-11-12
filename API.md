@@ -1,0 +1,1 @@
+Check the docs at http://docs.infobazooka.apiary.io
